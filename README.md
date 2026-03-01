@@ -6,6 +6,7 @@ A simple AI chatbot built with Python and the OpenAI API.
 - `main.py` — early learning code (basic API call, interactive chat, memory, personality)
 - `chatbot_ui.py` — main chatbot with a browser UI and chat history saving
 - `chat_history.json` — auto-generated file that saves each conversation (only for main.py)
+- `.env` — needs to be created and then add an API key
 
 ## Features
 - Conversational memory
@@ -17,12 +18,13 @@ A simple AI chatbot built with Python and the OpenAI API.
 
 1. Install dependencies:
 ```
-   pip install openai gradio
+  pip install openai gradio python-dotenv
 ```
 
 2. Add your OpenAI API key in the code:
-```python
-   client = OpenAI(api_key="your-api-key-here")
+- Create a `.env` file in the project folder with:
+```
+   OPENAI_API_KEY=<your-key-here>
 ```
 
 3. Run the chatbot:

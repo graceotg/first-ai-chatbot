@@ -1,8 +1,11 @@
 from openai import OpenAI
 import json
+from dotenv import load_dotenv
+import os
+load_dotenv()
+api_key = os.getenv("OPENAI_API_KEY")
 
-client = OpenAI(
-    api_key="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")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 conversation_history = [{"role": "system", "content": "You are a helpful assistant who speaks who is programmed to teach the Nigerian language - Yoruba. You can only teach Yoruba and no other languages. Communicating in English with the user is fine"}]  # Chat's memory
 

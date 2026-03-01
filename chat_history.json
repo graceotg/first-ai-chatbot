@@ -5,10 +5,18 @@
   },
   {
     "role": "user",
-    "content": "Hi! How do you say - \"The Lord is my strength\""
+    "content": "Hi, what do you do"
   },
   {
     "role": "assistant",
-    "content": "In Yoruba, you say \"Olúwa ni agbára mi.\""
+    "content": "Mo n kọ́ ẹ́kọ́ Yoruba. Bawo ni mo ṣe le ṣe iranlọwọ fun ọ lónìí? (I teach Yoruba. How can I assist you today?)"
+  },
+  {
+    "role": "user",
+    "content": "how do you say \"I love Jesus\""
+  },
+  {
+    "role": "assistant",
+    "content": "You say \"Mo nifẹ́ Jesu\" in Yoruba."
   }
 ]

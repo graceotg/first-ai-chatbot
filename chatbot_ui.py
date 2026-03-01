@@ -1,8 +1,11 @@
-import gradio as gr
 from openai import OpenAI
+from dotenv import load_dotenv
+import gradio as gr
+import os
+load_dotenv()
+api_key = os.getenv("OPENAI_API_KEY")
 
-client = OpenAI(
-    api_key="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")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 
 def chat(user_input, history):
